@@ -1,5 +1,7 @@
 Voice Maker includes or downloads these projects, each under its own license:
 GPT-SoVITS and its voice models (MIT), faster-whisper and Whisper large-v3-turbo (MIT),
 chinese-hubert-base (MIT), chinese-roberta-wwm-ext-large (Apache 2.0), PyTorch (BSD-3-Clause),
-uv (MIT or Apache 2.0), FFmpeg (GPL, downloaded separately), and other Python packages listed in requirements.txt.
+Chatterbox by Resemble AI (MIT; it adds an inaudible watermark to speech), Qwen3-TTS VoiceDesign by Alibaba Cloud (Apache 2.0),
+uv (MIT or Apache 2.0), FFmpeg (GPL, downloaded separately), and other Python packages listed in requirements.txt
+and the components folder.
 Accent clips: CSTR VCTK Corpus, University of Edinburgh (CC BY 4.0), trimmed and leveled.

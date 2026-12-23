@@ -1,11 +1,11 @@
 # Voice Maker
 
-Record yourself talking, and your own Windows PC learns to sound like you. Then type anything and hear it in your voice, with a British or other accent if you want. Claude can use your voices too.
+Copy your own voice, or describe a new one and have it made up for you, all on your own Windows PC. Write a script, give each line a voice and an accent like British, and export it as one file. Claude can use your voices too, from the Claude app or a terminal.
 
 **[Download Voice Maker](https://github.com/zekethegeek44/VoiceMaker-builds/releases/latest/download/VoiceMakerSetup.exe)**
 
 - **Private:** recordings and voices stay on your PC.
-- **Needs:** 64-bit Windows 10 or 11, 20 GB free, and internet for setup (about 7 GB). An NVIDIA graphics card is strongly recommended for training.
+- **Needs:** 64-bit Windows 10 or 11, about 20 GB free, and internet for setup. You pick which models to download (about 7 GB with just the first one), and can add more later. An NVIDIA graphics card is strongly recommended.
 - **English only** for now.
 - **Updates:** the app tells you when a new version is ready.
 
